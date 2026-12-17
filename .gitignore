@@ -1,0 +1,26 @@
+# Secrets & Local Credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*secret*
+*token*
+*.pem
+*.key
+*.p12
+.mcp_secrets.json
+
+# Python / Node / Local Envs
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Build & Media Outputs
+output/
+dist/
+build/
+
+# OS & Editor Noise
+.DS_Store
+Thumbs.db
